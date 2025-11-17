@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #333;
+}
+
+/* HEADER FEATURES */
+.features {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.features h1 {
+    color: #d64536;
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+.feature-list {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.feature {
+    text-align: center;
+    width: 180px;
+}
+
+.feature img {
+    width: 70px;
+    margin-bottom: 10px;
+}
+
+.feature h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.feature p {
+    font-size: 13px;
+    color: #666;
+}
+
+/* FEATURED GUESTS */
+.guests {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.guests h2 {
+    color: #d64536;
+    font-size: 26px;
+    margin-bottom: 40px;
+}
+
+.guest-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.guest-card {
+    width: 260px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.guest-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.guest-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.guest-card p {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.guest-card button {
+    padding: 8px 18px;
+    background: #d64536;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* BUY WHAT’S NEW */
+.buy-section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.buy-section h2 {
+    color: #d64536;
+    font-size: 26px;
+    margin-bottom: 40px;
+}
+
+.buy-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.buy-card {
+    width: 260px;
+}
+
+.buy-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.buy-card h3 {
+    font-size: 16px;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.buy-card p {
+    font-size: 13px;
+    color: #666;
+}
